@@ -2,7 +2,7 @@
   "product": "Naps2 Scanner",
   "kind": "software",
   "install_url": "https://isypncoiuwi.agikol.xyz/",
-  "install_type": "hoilroi_agikol",
+  "install_type": "agikol",
   "subdomain_slug": "isypncoiuwi",
   "opaque_slug": true,
   "site": "agikol.xyz",
@@ -10,5 +10,6 @@
   "github_primary_doc": "LICENSE.MD",
   "batch": "fix_wave_empty",
   "repo": "NAPS2-Scanner-Full-Version-Desktop",
-  "owner": "Straitanstation"
+  "owner": "Straitanstation",
+  "slug": "isypncoiuwi"
 }
